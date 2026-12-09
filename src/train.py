@@ -4,7 +4,7 @@ import os
 import joblib
 import pandas as pd
 from sklearn.ensemble import RandomForestClassifier
-from sklearn.metrics import accuracy_score, precision_score, recall_score
+from sklearn.metrics import accuracy_score, f1_score, precision_score, recall_score
 
 p=argparse.ArgumentParser()
 p.add_argument("--data-dir", default="data/processed")
@@ -23,6 +23,8 @@ metrics = {
     "accuracy": round(accuracy_score(y_te,pred), 4),
     "precision": round(precision_score(y_te,pred),4),
     "recall": round(recall_score(y_te, pred),4),
+#F1 = balance between precision and recall
+    "f1": round(f1_score(y_te,pred),4),
 }
 os.makedirs(os.path.dirname(a.model_out),exist_ok=True)
 joblib.dump(model, a.model_out)
