@@ -9,8 +9,8 @@ stages:
       size: 121955
     - path: src/preprocess.py
       hash: md5
-      md5: eedf9a7de880daf0c0a312c894b23308
-      size: 1457
+      md5: 433fae19e5134732abe731efd661f134
+      size: 1484
     params:
       params.yaml:
         preprocess.scaler: none
@@ -31,11 +31,11 @@ stages:
       nfiles: 2
     - path: src/train.py
       hash: md5
-      md5: 4fd6666134263c48163d25b2fc2d5b0e
-      size: 1210
+      md5: 66f11305cd0fff1140f6b2a86ab81556
+      size: 1241
     params:
       params.yaml:
-        train.n_estimators: 100
+        train.n_estimators: 300
     outs:
     - path: models/metrics.json
       hash: md5
