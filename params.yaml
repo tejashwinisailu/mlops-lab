@@ -1,5 +1,5 @@
 preprocess:
-  scaler: none
+  scaler: standard
   test_size: 0.2
 train:
   n_estimators: 300
